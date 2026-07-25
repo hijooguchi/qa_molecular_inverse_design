@@ -8,7 +8,7 @@ If you are using the code in your research, please cite the corresponding public
 
 Y. Deguchi and M. Taki. 
 A property–agnostic framework for scalable molecular inverse design via quantum annealing. 
-*Digital Discovery* (2026). http://dx.doi.org/10.1039/D6DD00012F
+*Digital Discovery* (2026) 5 (7): 2861–2874. http://dx.doi.org/10.1039/D6DD00012F
 
     @Article{10.1039/d6dd00012f,
         author = {Deguchi, Yuki and Taki, Masato},
